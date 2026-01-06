@@ -1,0 +1,21 @@
+@keyframes butao {
+    100%,0%{
+        scale: 100%;
+        border-radius: 15px;
+    }
+
+    50%{
+        scale: 101%;
+        border-radius: 25px;
+    }
+}
+
+@keyframes link {
+    100%,0%{
+         width: 100%;
+    }   
+
+    50%{
+       width: 0%;
+    }
+}

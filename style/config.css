@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(255, 250, 246)
+;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+a::after{
+    content: ''; /* Essencial para que o pseudo-elemento apareça */
+    display: block; /* Transforma em bloco para ter largura e altura */
+    width: 100%; /* A linha terá a largura total do h1 */
+    height: 2px; /* Espessura da linha */
+    background-color: #333; /* Cor da linha */
+    animation: link 2s infinite;
+}   
